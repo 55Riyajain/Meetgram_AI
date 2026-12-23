@@ -1,0 +1,91 @@
+:root {
+  color: #172820;
+  background: #f5f4ec;
+  font-family: 'DM Sans', sans-serif;
+  font-synthesis: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.page {
+  max-width: 88rem;
+  margin-inline: auto;
+  padding: 0 clamp(1.5rem, 6vw, 6rem) clamp(2rem, 6vw, 5rem);
+}
+
+.site-header {
+  padding-block: 1.75rem;
+  border-bottom: 1px solid #ced1c1;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+}
+
+.status {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(2rem, 7vw, 7rem);
+  padding-block-start: clamp(2.5rem, 8vw, 7rem);
+}
+
+.status-message h1 {
+  max-width: 13ch;
+  margin: 0;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: clamp(2.25rem, 4.8vw, 5rem);
+  letter-spacing: -0.06em;
+  line-height: 1.08;
+}
+
+.status-message p {
+  max-width: 34ch;
+  margin: 1.5rem 0 2rem;
+  color: #45574c;
+  font-size: 1.125rem;
+  line-height: 1.6;
+}
+
+.status-message a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.8rem 1.1rem;
+  border-radius: 0.375rem;
+  color: #fff;
+  background: #203e2e;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.status-message a:hover {
+  background: #305740;
+}
+
+.status-message a:focus-visible {
+  outline: 2px solid #203e2e;
+  outline-offset: 4px;
+}
+
+.status-art {
+  min-height: clamp(19rem, 34vw, 32rem);
+  border-radius: 0.75rem;
+  background:
+    repeating-radial-gradient(ellipse at 110% 110%, transparent 0 19px, #e5edaa66 20px 21px, transparent 22px 34px),
+    radial-gradient(ellipse at 100% 90%, #9aa260, #203e2e 64%);
+}
+
+@media (max-width: 42rem) {
+  .status {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .status-art {
+    min-height: 9rem;
+  }
+}
